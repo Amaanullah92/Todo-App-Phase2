@@ -1,0 +1,9 @@
+Fix Dockerfile to maintain backend directory structure
+
+- Copy files to /app/backend/ to preserve import paths
+- Set PYTHONPATH=/app to enable backend.src.* imports
+- Update uvicorn command to use backend.src.api.main:app
+
+This fixes ModuleNotFoundError for backend.src.database imports.
+
+Co-Authored-By: Claude Sonnet 4.5 <noreply@anthropic.com>
